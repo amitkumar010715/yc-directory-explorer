@@ -5,6 +5,8 @@
   "author": {
     "name": "AMIT"
   },
+  "homepage": "https://github.com/amitkumar010715/yc-directory-explorer",
+  "repository": "https://github.com/amitkumar010715/yc-directory-explorer",
   "skills": "./skills/",
   "interface": {
     "displayName": "YC Directory Explorer",
