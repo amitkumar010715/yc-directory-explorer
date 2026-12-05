@@ -1,0 +1,23 @@
+{
+  "name": "yc-directory-explorer",
+  "version": "0.1.0",
+  "description": "Explore, filter, inspect, and compare companies in the public Y Combinator startup directory.",
+  "author": {
+    "name": "AMIT"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "YC Directory Explorer",
+    "shortDescription": "Search and compare YC startups from Codex.",
+    "longDescription": "Explore the current public Y Combinator company directory by batch, industry, location, status, founder, technology, and keywords, with verified official profile links.",
+    "developerName": "AMIT",
+    "category": "Productivity",
+    "capabilities": [
+      "YC startup discovery",
+      "Directory filtering",
+      "Company comparison",
+      "Official profile research"
+    ],
+    "defaultPrompt": "Use $explore-yc-directory to find YC startups that match my criteria."
+  }
+}
